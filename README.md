@@ -24,7 +24,7 @@ git clone https://github.com/hawsn-nr/MountainCar.git
 cd MountainCar
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install "gymnasium[classic-control]" numpy matplotlib jupyterlab
+python -m pip install "gymnasium[classic-control]" numpy matplotlib imageio pillow jupyterlab
 jupyter lab
 ```
 
